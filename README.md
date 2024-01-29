@@ -885,4 +885,3 @@ curl --location 'https://egw-development.emddi.net/api/v1/directions?key=ABCEDFD
 | 404 | `NOT FOUND` |
 | 500 | `INTERNAL SERVER ERROR` |
 
-"# API-docs" 
